@@ -4,3 +4,4 @@
 - [ ] refactor names of async methods
 - [ ] move `OutputPath` out from `ScanOptons`
 - [ ] remove *Escl* prefix from class' names
+- [ ] SaveFileDialog for path
