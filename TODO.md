@@ -1,5 +1,3 @@
-# TODO
-
 - [ ] exceptions
 - [ ] input data validation
 - [ ] unit tests for file fetcher
