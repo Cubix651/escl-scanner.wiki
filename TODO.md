@@ -1,5 +1,6 @@
 - [ ] exceptions
 - [ ] input data validation
+  - [ ] link width with x offset and max width
 - [ ] unit tests for file fetcher
 - [ ] refactor names of async methods
 - [ ] move `OutputPath` out from `ScanOptons`
